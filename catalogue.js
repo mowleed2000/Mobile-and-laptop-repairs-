@@ -55,6 +55,9 @@
             if (product.category === 'Smartphones') parts.push('<span class="models-label">Phone details available</span>');
         }
         if (product.detailNote && product.category === 'Smartphones') parts.push('<span class="catalogue-enquire">' + escapeHtml(product.detailNote) + '</span>');
+        if (product.strength && ['Nicotine Pouches', 'Replacement Pods'].indexOf(product.category) !== -1) {
+            parts.push('<span class="models-label">Strength: ' + escapeHtml(product.strength) + '</span>');
+        }
         var info = infoLabel ? ' <button type="button" class="catalogue-info-link" onclick="openFlavorModal(' + index + ')">' + escapeHtml(infoLabel) + '</button>' : '';
         return '<span class="product-summary-lines">' + parts.join('<br>') + '</span>' + info;
     }
@@ -86,10 +89,11 @@
                 var match = nameMatch || brandMatch || descMatch || flavorMatch || variantMatch || modelMatch;
                 if (!match) return false;
             }
-            var catOk=currentCategory==='All Products'||product.category===currentCategory||(currentCategory==='Vapes'&&/^(Prefilled Pod Kits|Starter Vape Kits & Refillable Devices)$/.test(product.category));
+            var catOk=currentCategory==='All Products'||product.category===currentCategory||(currentCategory==='Vapes'&&/^(Prefilled Pod Kits|Reusable Vape Devices & Kits)$/.test(product.category));
             if(!catOk)return false;
             if(bf&&(product.brand||'')!==bf&&(product.name||'').indexOf(bf)<0)return false;
-            if(sf&&(product.strength||'')!==sf)return false;
+            var productStrengths=product.strengthOptions&&product.strengthOptions.length?product.strengthOptions:[product.strength||''];
+            if(sf&&productStrengths.indexOf(sf)===-1)return false;
             if(zf&&(product.bottleSize||'')!==zf)return false;
             if(af&&(product.subcategory||'')!==af)return false;
             if(pf&&(product.phoneBrand||'')!==pf)return false;
@@ -113,6 +117,7 @@
                     pill.textContent = String(counts[cat]);
                 }
             });
+            if (label.indexOf('Pods') !== -1 && label.indexOf('Prefilled Pod Kits') === -1) { pill.textContent = String(counts['Replacement Pods'] || 0); }
             if (label.indexOf('Tablets') !== -1 && typeof counts['Tablets'] === 'undefined') {
                 pill.textContent = '0';
             }
@@ -140,7 +145,7 @@
             imgHtml = '<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;color:#94a3b8;font-size:0.85rem;text-align:center;padding:12px;"><i class="fa-solid fa-camera" style="font-size:2.2rem;margin-bottom:8px;color:#e11d2a;"></i><span>Photo arriving soon<br>In stock in store</span></div>';
         }
 
-        var ageRestricted = ['Prefilled Pod Kits', 'Starter Vape Kits & Refillable Devices', 'E-Liquids', 'Nicotine Pouches'].indexOf(product.category) !== -1;
+        var ageRestricted = ['Prefilled Pod Kits', 'Reusable Vape Devices & Kits', 'Replacement Pods', 'E-Liquids', 'Nicotine Pouches'].indexOf(product.category) !== -1;
         var ageBadge = ageRestricted ? '<span class="age-18-badge" title="18+ only" style="position:absolute;top:10px;right:10px;background:#e11d2a;color:#fff;font-size:0.72rem;font-weight:800;padding:2px 8px;border-radius:100px;">18+</span>' : '';
 
         card.innerHTML =
@@ -159,16 +164,50 @@
         return card;
     }
 
+    function replaceSelectOptions(selectId, values) {
+        var select = document.getElementById(selectId);
+        if (!select) return;
+        var placeholder = select.options.length ? select.options[0].textContent : 'All';
+        var oldValue = select.value;
+        select.innerHTML = '';
+        var first = document.createElement('option');
+        first.value = '';
+        first.textContent = placeholder;
+        select.appendChild(first);
+        Array.from(new Set(values.filter(Boolean))).sort().forEach(function (value) {
+            var option = document.createElement('option');
+            option.value = value;
+            option.textContent = value;
+            select.appendChild(option);
+        });
+        if (values.indexOf(oldValue) !== -1) select.value = oldValue;
+    }
+
     function updateFilterVisibility() {
-        var categoryMap = {
+        var filterGroups = {
             pouches: currentCategory === 'Nicotine Pouches',
+            pods: currentCategory === 'Replacement Pods',
             liquids: currentCategory === 'E-Liquids',
             accessories: currentCategory === 'Tech Accessories',
             phones: currentCategory === 'Smartphones'
         };
         document.querySelectorAll('#catalogueFilters [data-filter]').forEach(function (control) {
-            control.hidden = !categoryMap[control.getAttribute('data-filter')];
+            var keys = (control.getAttribute('data-filter') || '').split(',');
+            control.hidden = !keys.some(function (key) { return filterGroups[key]; });
         });
+
+        if (typeof productsData !== 'undefined') {
+            var relevant = productsData.filter(function (product) {
+                return product.category === currentCategory;
+            });
+            replaceSelectOptions('catalogueBrandFilter', relevant.map(function (product) { return product.brand; }));
+            var strengths = [];
+            relevant.forEach(function (product) {
+                if (product.strengthOptions && product.strengthOptions.length) strengths = strengths.concat(product.strengthOptions);
+                else if (product.strength) strengths.push(product.strength);
+            });
+            replaceSelectOptions('catalogueStrengthFilter', strengths);
+        }
     }
 
     function renderCatalogue(keepCount) {
@@ -252,7 +291,7 @@
             modalImg.style.display = 'none';
         }
 
-        var ageRestricted = ['Prefilled Pod Kits', 'Starter Vape Kits & Refillable Devices', 'E-Liquids', 'Nicotine Pouches'].indexOf(product.category) !== -1;
+        var ageRestricted = ['Prefilled Pod Kits', 'Reusable Vape Devices & Kits', 'Replacement Pods', 'E-Liquids', 'Nicotine Pouches'].indexOf(product.category) !== -1;
         modalCat.textContent = ageRestricted ? product.category + ' • 18+' : product.category;
         modalTitle.textContent = product.name;
 
@@ -288,7 +327,7 @@
         if (product.flavorNote || product.detailNote || product.availability || !product.price || product.price === 'Enquire for price') {
             var note = document.createElement('p');
             note.className = 'catalogue-modal-note';
-            note.textContent = [product.flavorNote, product.detailNote, product.availability, (!product.price || product.price === 'Enquire for price') ? 'Call to confirm current price and availability.' : ''].filter(Boolean).join(' ');
+            note.textContent = [product.flavorNote, product.strength ? 'Strength: ' + product.strength : '', product.detailNote, product.availability, (!product.price || product.price === 'Enquire for price') ? 'Call to confirm current price and availability.' : ''].filter(Boolean).join(' ');
             chipsWrap.appendChild(note);
         }
 
@@ -323,10 +362,7 @@
 
         function boot() {
             updateCategoryCounts();
-            function fill(id,vals){var e=document.getElementById(id);if(!e)return;var first=e.options[0];e.innerHTML='';e.appendChild(first);Array.from(new Set(vals.filter(Boolean))).sort().forEach(function(v){var o=document.createElement('option');o.value=v;o.textContent=v;e.appendChild(o);});}
-            fill('catalogueBrandFilter',productsData.filter(function(p){return p.category==='Nicotine Pouches';}).map(function(p){return p.brand;}));
-            fill('catalogueStrengthFilter',productsData.filter(function(p){return p.category==='Nicotine Pouches';}).map(function(p){return p.strength;}));
-            updateFilterVisibility();
+                        updateFilterVisibility();
             var params = new URLSearchParams(window.location.search);
             var category = params.get('category');
             if (category) {

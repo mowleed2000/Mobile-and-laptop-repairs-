@@ -2295,7 +2295,7 @@ const productsData = [
     },
     {
         "name": "Vaporesso GTX Go 80 Vape Kit",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Vaporesso",
         "price": "£19.99",
         "image": "catalogue-images/Vaporesso GTX Go 80 kit.jpg",
@@ -2309,7 +2309,7 @@ const productsData = [
     },
     {
         "name": "Vaporesso Luxe S Vape Kit",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Vaporesso",
         "price": "£36.99",
         "image": "catalogue-images/Vaporesso Luxe S kit.jpg",
@@ -2323,7 +2323,7 @@ const productsData = [
     },
     {
         "name": "NeXlim 2",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "NeXlim",
         "price": "Enquire for price",
         "image": "catalogue-images/NeXlim 2 kit.jpg",
@@ -2337,7 +2337,7 @@ const productsData = [
     },
     {
         "name": "Geek Vape iFC Kit",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Geek Vape",
         "price": "£24.99",
         "image": "catalogue-images/Geekvape iFC kit.jpg",
@@ -2351,7 +2351,7 @@ const productsData = [
     },
     {
         "name": "Voopoo Drag X2",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Voopoo",
         "price": "Enquire for price",
         "image": "catalogue-images/Voopoo Drag X2 kit.jpg",
@@ -2364,7 +2364,7 @@ const productsData = [
     },
     {
         "name": "Vaporesso Target 100",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Vaporesso",
         "price": "£44.99",
         "image": "catalogue-images/Vaporesso Target 100 kit.jpg",
@@ -2378,7 +2378,7 @@ const productsData = [
     },
     {
         "name": "Vaporesso Forz TX80",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Vaporesso",
         "price": "£39.99",
         "image": "catalogue-images/Vaporesso Forz TX80 kit.jpg",
@@ -2392,7 +2392,7 @@ const productsData = [
     },
     {
         "name": "Geek Vape Aegis X Vape Kit",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Geek Vape",
         "price": "Enquire for price",
         "image": "catalogue-images/Geekvape Aegis X kit.jpg",
@@ -2405,7 +2405,7 @@ const productsData = [
     },
     {
         "name": "Smok Mag Solo Kit",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Smok",
         "price": "£36.99",
         "image": "catalogue-images/Smok Mag Solo kit.jpg",
@@ -2419,7 +2419,7 @@ const productsData = [
     },
     {
         "name": "Smok X-Priv Kit",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Smok",
         "price": "£49.99",
         "image": "catalogue-images/Smok X-Priv kit.jpg",
@@ -2433,7 +2433,7 @@ const productsData = [
     },
     {
         "name": "Geek Vape Obelisk 65 Vape Kit",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Geek Vape",
         "price": "Enquire for price",
         "image": "catalogue-images/Geekvape Obelisk 65 kit.jpg",
@@ -2446,7 +2446,7 @@ const productsData = [
     },
     {
         "name": "Smok Mag V8",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Smok",
         "price": "Enquire for price",
         "image": "catalogue-images/Smok Mag V8 kit box transparent png.jpg",
@@ -2459,7 +2459,7 @@ const productsData = [
     },
     {
         "name": "Voopoo Drag X Pro",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Voopoo",
         "price": "£37.99",
         "image": "catalogue-images/Voopoo Drag X Pro kit.jpg",
@@ -2473,7 +2473,7 @@ const productsData = [
     },
     {
         "name": "Aspire Zelos 3",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Aspire",
         "price": "£49.99",
         "image": "catalogue-images/Aspire Zelos 3 kit.jpg",
@@ -2487,7 +2487,7 @@ const productsData = [
     },
     {
         "name": "OXVA Xlim Pro",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "OXVA",
         "price": "Enquire for price",
         "image": "catalogue-images/OXVA Xlim Pro kit box transparent png.jpg",
@@ -2501,7 +2501,7 @@ const productsData = [
     },
     {
         "name": "OXVA Xlim Pro 2",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "OXVA",
         "price": "Enquire for price",
         "image": "catalogue-images/OXVA Xlim Pro 2 kit.jpg",
@@ -2515,7 +2515,7 @@ const productsData = [
     },
     {
         "name": "OXVA Xlim 3",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "OXVA",
         "price": "Enquire for price",
         "image": "catalogue-images/OXVA Xlim 3.jpg",
@@ -2528,7 +2528,7 @@ const productsData = [
     },
     {
         "name": "Uwell Caliburn X Pod",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Uwell",
         "price": "£29.99",
         "image": "catalogue-images/Uwell Caliburn X kit box transparent png.jpg",
@@ -2542,7 +2542,7 @@ const productsData = [
     },
     {
         "name": "Uwell Caliburn (Koko Prime)",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Uwell",
         "price": "Enquire for price",
         "image": "catalogue-images/Uwell Caliburn Tenet Koko kit box transparent png.jpg",
@@ -2555,7 +2555,7 @@ const productsData = [
     },
     {
         "name": "Uwell Caliburn GK2",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Uwell",
         "price": "£29.99",
         "image": "catalogue-images/Uwell Caliburn GK2 kit.jpg",
@@ -2569,7 +2569,7 @@ const productsData = [
     },
     {
         "name": "Uwell Caliburn AK3",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Uwell",
         "price": "£24.99",
         "image": "catalogue-images/Uwell Caliburn AK3 kit.jpg",
@@ -2583,7 +2583,7 @@ const productsData = [
     },
     {
         "name": "Smok Nord X Kit",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Smok",
         "price": "£33.99",
         "image": "catalogue-images/Smok Nord X kit.jpg",
@@ -2597,7 +2597,7 @@ const productsData = [
     },
     {
         "name": "Smok Novo 4 Kit",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Smok",
         "price": "Enquire for price",
         "image": "catalogue-images/Smok Novo 4 kit.jpg",
@@ -2610,7 +2610,7 @@ const productsData = [
     },
     {
         "name": "Vaporesso Xros Nano",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Vaporesso",
         "price": "Enquire for price",
         "image": "catalogue-images/Vaporesso Xros Nano (Original.jpg",
@@ -2623,7 +2623,7 @@ const productsData = [
     },
     {
         "name": "Aspire BP60 Vape Kit",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Aspire",
         "price": "£24.99",
         "image": "catalogue-images/Aspire BP60 kit.jpg",
@@ -2637,7 +2637,7 @@ const productsData = [
     },
     {
         "name": "Eleaf iJust P48 Vape Kit",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Eleaf",
         "price": "Enquire for price",
         "image": "catalogue-images/Eleaf iJust P48 kit.jpg",
@@ -2650,7 +2650,7 @@ const productsData = [
     },
     {
         "name": "Vaporesso Luxe X2",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Vaporesso",
         "price": "Enquire for price",
         "image": "catalogue-images/Vaporesso Luxe X2 kit.jpg",
@@ -2663,7 +2663,7 @@ const productsData = [
     },
     {
         "name": "Vaporesso Luxe X Pro",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Vaporesso",
         "price": "Enquire for price",
         "image": "catalogue-images/Vaporesso Luxe X Pro kit.jpg",
@@ -2676,7 +2676,7 @@ const productsData = [
     },
     {
         "name": "Vaporesso Xros Pro 2",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Vaporesso",
         "price": "Enquire for price",
         "image": "catalogue-images/Vaporesso Xros Pro 2 kit.jpg",
@@ -2689,7 +2689,7 @@ const productsData = [
     },
     {
         "name": "Vaporesso Xros 6 Nano",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Vaporesso",
         "price": "Enquire for price",
         "image": "catalogue-images/Vaporesso Xros 6 Nano kit.jpg",
@@ -2702,7 +2702,7 @@ const productsData = [
     },
     {
         "name": "Vaporesso Xros Pro",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Vaporesso",
         "price": "Enquire for price",
         "image": "catalogue-images/Vaporesso Xros Pro kit box transparent png.jpg",
@@ -2715,7 +2715,7 @@ const productsData = [
     },
     {
         "name": "Vaporesso Xros 6",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Vaporesso",
         "price": "Enquire for price",
         "image": "catalogue-images/Vaporesso Xros 6 kit.jpg",
@@ -2728,7 +2728,7 @@ const productsData = [
     },
     {
         "name": "Vaporesso Xros 5",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Vaporesso",
         "price": "Enquire for price",
         "image": "catalogue-images/Vaporesso Xros 5 kit.jpg",
@@ -2741,7 +2741,7 @@ const productsData = [
     },
     {
         "name": "Vaporesso Xros 4",
-        "category": "Starter Vape Kits & Refillable Devices",
+        "category": "Reusable Vape Devices & Kits",
         "brand": "Vaporesso",
         "price": "Enquire for price",
         "image": "catalogue-images/Vaporesso Xros 4 kit box transparent png.jpg",
@@ -3033,7 +3033,8 @@ const productsData = [
             "Purple Grape +more"
         ],
         "description": "Strong or extra-strong nicotine pouches (Exclusive and Gold Edition ranges).",
-        "strength": "Varies by edition; check pack"
+        "strength": "Varies by edition; check pack",
+        "detailNote": "The pictured Gold Edition pack shows 17mg per pouch; other editions may differ."
     },
     {
         "name": "Cuba Nicotine Pouches",
@@ -3047,7 +3048,7 @@ const productsData = [
         ],
         "flavors": [],
         "description": "Extra-strong nicotine pouches.",
-        "strength": "Extra strong (mg not shown)"
+        "strength": "Extra strong; exact mg not confirmed"
     },
     {
         "name": "XQS Nicotine Pouches",
@@ -3063,7 +3064,7 @@ const productsData = [
             "Tropical"
         ],
         "description": "Nicotine pouches.",
-        "strength": "10mg"
+        "strength": "10mg per pouch"
     },
     {
         "name": "Mynt Nicotine Pouches",
@@ -3079,7 +3080,7 @@ const productsData = [
             "Mango"
         ],
         "description": "Nicotine pouches.",
-        "strength": "15mg"
+        "strength": "15mg per pouch"
     },
     {
         "name": "Nordic Spirit Nicotine Pouches",
@@ -3098,6 +3099,31 @@ const productsData = [
         "description": "Nordic Spirit Frosty Mint moist nicotine pouches. Check the pack for strength details.",
         "cardTypeLabel": "NICOTINE POUCHES",
         "flavorNote": "Frosty Mint",
-        "strength": "Strength not confirmed; check pack"
+        "strength": "Strength variant not visible; check pack"
+    },
+    {
+        "name": "IVG Smart Max Fizzy Cherry Replacement Pod",
+        "category": "Replacement Pods",
+        "brand": "IVG",
+        "price": "Enquire for price",
+        "image": "catalogue-images/Pro Fizzy Cherry Smart Pod.jpg",
+        "variants": [
+            "IVG Smart Max replacement refill",
+            "2ml prefilled pod + 10ml refill container",
+            "10mg/ml or 20mg/ml nicotine salt"
+        ],
+        "models": [],
+        "flavors": [
+            "Fizzy Cherry"
+        ],
+        "description": "Replacement pod and refill container for the reusable IVG Smart Max device. Call to confirm the available strength and current stock.",
+        "cardTypeLabel": "REPLACEMENT POD",
+        "flavorNote": "Fizzy Cherry",
+        "strength": "10mg/ml or 20mg/ml; confirm exact pack",
+        "strengthOptions": [
+            "10mg/ml",
+            "20mg/ml"
+        ],
+        "availability": "Call to confirm strength and stock"
     }
 ];
