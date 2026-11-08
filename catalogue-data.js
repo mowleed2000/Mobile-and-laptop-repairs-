@@ -3080,5 +3080,24 @@ const productsData = [
         ],
         "description": "Nicotine pouches.",
         "strength": "15mg"
+    },
+    {
+        "name": "Nordic Spirit Nicotine Pouches",
+        "category": "Nicotine Pouches",
+        "brand": "Nordic Spirit",
+        "price": "Enquire for price",
+        "image": "catalogue-images/Nordic Spirit (JTI).webp",
+        "variants": [
+            "Nordic Spirit",
+            "Moist nicotine pouches",
+            "Frosty Mint"
+        ],
+        "flavors": [
+            "Frosty Mint"
+        ],
+        "description": "Nordic Spirit Frosty Mint moist nicotine pouches. Check the pack for strength details.",
+        "cardTypeLabel": "NICOTINE POUCHES",
+        "flavorNote": "Frosty Mint",
+        "strength": "Strength not confirmed; check pack"
     }
 ];

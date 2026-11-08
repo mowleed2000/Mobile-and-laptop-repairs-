@@ -48,23 +48,6 @@
     document.addEventListener('pointerdown', prefetchNavigationIntent, {passive:true});
     document.addEventListener('focusin', prefetchNavigationIntent);
 
-    function prefetchPrimaryPages() {
-        var links = document.querySelectorAll('.nav-links > li > a[href]');
-        links.forEach(prefetchLink);
-    }
-
-    document.addEventListener('DOMContentLoaded', function () {
-        var connection = navigator.connection;
-        if (connection && (connection.saveData || /(^|-)3g$|(^|-)2g$/.test(connection.effectiveType || ''))) return;
-        window.setTimeout(function () {
-            if ('requestIdleCallback' in window) {
-                window.requestIdleCallback(prefetchPrimaryPages, {timeout: 1800});
-            } else {
-                prefetchPrimaryPages();
-            }
-        }, 700);
-    }, {once:true});
-
     document.addEventListener('DOMContentLoaded', function () {
         var menuBtn = document.getElementById('mobileMenuBtn');
         var navLinks = document.getElementById('navLinks');

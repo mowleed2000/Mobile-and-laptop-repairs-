@@ -2,6 +2,8 @@
     'use strict';
 
     var currentCategory = 'All Products';
+    var cataloguePageSize = 30;
+    var displayedCount = cataloguePageSize;
     var searchTimer = null;
     var indexMap = null;
 
@@ -157,27 +159,39 @@
         return card;
     }
 
-    function renderCatalogue() {
+    function updateFilterVisibility() {
+        var categoryMap = {
+            pouches: currentCategory === 'Nicotine Pouches',
+            liquids: currentCategory === 'E-Liquids',
+            accessories: currentCategory === 'Tech Accessories',
+            phones: currentCategory === 'Smartphones'
+        };
+        document.querySelectorAll('#catalogueFilters [data-filter]').forEach(function (control) {
+            control.hidden = !categoryMap[control.getAttribute('data-filter')];
+        });
+    }
+
+    function renderCatalogue(keepCount) {
         var grid = document.getElementById('catalogueGrid');
         if (!grid || typeof productsData === 'undefined') return;
+        if (!keepCount) displayedCount = cataloguePageSize;
 
         var searchInput = document.getElementById('catalogueSearch');
         var query = searchInput ? searchInput.value : '';
         var list = getFilteredProducts(query);
         var total = list.length;
+        var showCount = Math.min(total, displayedCount);
         var map = getIndexMap();
 
         grid.innerHTML = '';
         var newCards = document.createDocumentFragment();
-
-        for (var i = 0; i < total; i++) {
+        for (var i = 0; i < showCount; i++) {
             var product = list[i];
             var key = product.name + '|' + product.category + '|' + product.image;
             var index = map ? map[key] : undefined;
             if (typeof index === 'undefined') index = productsData.indexOf(product);
             newCards.appendChild(makeCard(product, index, i));
         }
-
         grid.appendChild(newCards);
 
         if (!total) {
@@ -188,6 +202,16 @@
             grid.appendChild(empty);
         }
 
+        var moreButton = document.getElementById('catalogueLoadMore');
+        if (moreButton) {
+            moreButton.hidden = showCount >= total;
+            moreButton.textContent = 'Load 30 more products (' + Math.max(0, total - showCount) + ' remaining)';
+        }
+    }
+
+    function loadMoreProducts() {
+        displayedCount += cataloguePageSize;
+        renderCatalogue(true);
     }
 
     function selectCategory(cat, el) {
@@ -282,6 +306,7 @@
     }
 
     window.selectCategory = selectCategory;
+    window.loadMoreProducts = loadMoreProducts;
     window.filterProducts = filterProducts;
     window.openFlavorModal = openFlavorModal;
     window.closeFlavorModal = closeFlavorModal;
@@ -301,6 +326,7 @@
             function fill(id,vals){var e=document.getElementById(id);if(!e)return;var first=e.options[0];e.innerHTML='';e.appendChild(first);Array.from(new Set(vals.filter(Boolean))).sort().forEach(function(v){var o=document.createElement('option');o.value=v;o.textContent=v;e.appendChild(o);});}
             fill('catalogueBrandFilter',productsData.filter(function(p){return p.category==='Nicotine Pouches';}).map(function(p){return p.brand;}));
             fill('catalogueStrengthFilter',productsData.filter(function(p){return p.category==='Nicotine Pouches';}).map(function(p){return p.strength;}));
+            updateFilterVisibility();
             var params = new URLSearchParams(window.location.search);
             var category = params.get('category');
             if (category) {
@@ -309,13 +335,14 @@
                 if (category === 'Vapes' || category === 'Vapes & Pod Systems' || category === 'Vape Kits') targetCategory = 'Vapes';
                 if (category === 'Accessories') targetCategory = 'Tech Accessories';
                 if (category === 'Smartphones') targetCategory = 'Smartphones';
+                if (category === 'Pods' || category === 'Replacement Pods') targetCategory = 'Replacement Pods';
                 if (category === 'Nicotine Pouches') targetCategory = 'Nicotine Pouches';
                 if (category === 'Cases' || category === 'Protection & Cases') targetCategory = 'Protection & Cases';
 
                 var foundItem = null;
                 document.querySelectorAll('.sidebar-nav-item').forEach(function (item) {
                     var label = (item.textContent || '').replace(/\s+/g, ' ').trim();
-                    if (label.indexOf(targetCategory) !== -1 || (targetCategory === 'Vapes' && label.indexOf('Prefilled Pod Kits') !== -1)) {
+                    if (label.indexOf(targetCategory) !== -1 || (targetCategory === 'Vapes' && label.indexOf('Prefilled Pod Kits') !== -1) || (targetCategory === 'Replacement Pods' && label.indexOf('Pods') !== -1)) {
                         foundItem = item;
                     }
                 });

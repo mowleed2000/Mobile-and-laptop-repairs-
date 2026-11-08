@@ -7,6 +7,17 @@
     <meta name="description" content="Browse smartphones, phone cases, tech accessories, gaming products, vape kits, e-liquids, and nicotine pouches at Mobile and Laptop Repairs in West Kensington. Call to confirm price and availability.">
     <link rel="preload" href="style.css?v=20261101-ready1" as="style">
     <link rel="stylesheet" href="style.css?v=20261101-ready1">
+<style>
+.catalogue-filter-row{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:0 0 18px}.catalogue-filter-control[hidden],#catalogueLoadMore[hidden]{display:none!important}
+.catalogue-filter-control{display:grid;gap:6px;min-width:170px;color:#cbd5e1;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.catalogue-filter-select{appearance:none;-webkit-appearance:none;width:100%;min-height:44px;padding:10px 38px 10px 13px;border:1px solid #343b49;border-radius:10px;background-color:#151922;color:#f8fafc;font:inherit;font-size:.88rem;letter-spacing:0;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.16);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23aab5c5' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center}
+.catalogue-filter-select:hover{border-color:#697487;background-color:#1b202b}
+.catalogue-filter-select:focus{outline:2px solid rgba(56,189,248,.55);outline-offset:2px;border-color:#38bdf8}
+.catalogue-filter-select option{background:#151922;color:#f8fafc}
+#catalogueLoadMore{display:block;margin:24px auto 8px;padding:12px 22px;border:1px solid rgba(56,189,248,.45);border-radius:10px;background:#12232c;color:#56c9ff;font-weight:800;cursor:pointer}
+#catalogueLoadMore:hover{background:#173443;border-color:#56c9ff}
+@media(max-width:600px){.catalogue-filter-control{min-width:calc(50% - 8px);flex:1}.catalogue-filter-row{gap:9px}}
+</style>
 </head>
 <body>
 
@@ -159,12 +170,12 @@
 
             <!-- Right Main Content -->
             <main class="catalogue-main">
-                <div class="catalogue-filter-row" style="display:flex;gap:10px;flex-wrap:wrap;margin:0 0 16px;">
-<label>Company <select id="catalogueBrandFilter" onchange="filterProducts()"><option value="">All companies</option></select></label>
-<label>Strength <select id="catalogueStrengthFilter" onchange="filterProducts()"><option value="">All strengths</option></select></label>
-<label>Bottle size <select id="catalogueSizeFilter" onchange="filterProducts()"><option value="">All sizes</option><option>10ml</option><option>50ml</option><option>100ml</option></select></label>
-<label>Accessory type <select id="catalogueAccessoryFilter" onchange="filterProducts()"><option value="">All types</option><option>Chargers</option><option>Power banks</option><option>Headphones</option><option>Wireless headphones / earphones</option><option>OTG/adapters</option><option>SD cards/USB</option><option>Other</option></select></label>
-<label>Phone brand <select id="cataloguePhoneFilter" onchange="filterProducts()"><option value="">All phone brands</option><option>iPhone</option><option>Samsung</option><option>Google</option><option>Nokia</option><option>Other brands</option></select></label></div>
+                <div class="catalogue-filter-row" id="catalogueFilters">
+<label class="catalogue-filter-control" data-filter="pouches">Company <select class="catalogue-filter-select" id="catalogueBrandFilter" onchange="filterProducts()"><option value="">All companies</option></select></label>
+<label class="catalogue-filter-control" data-filter="pouches">Strength <select class="catalogue-filter-select" id="catalogueStrengthFilter" onchange="filterProducts()"><option value="">All strengths</option></select></label>
+<label class="catalogue-filter-control" data-filter="liquids">Bottle size <select class="catalogue-filter-select" id="catalogueSizeFilter" onchange="filterProducts()"><option value="">All sizes</option><option>10ml</option><option>50ml</option><option>100ml</option></select></label>
+<label class="catalogue-filter-control" data-filter="accessories">Accessory type <select class="catalogue-filter-select" id="catalogueAccessoryFilter" onchange="filterProducts()"><option value="">All types</option><option>Chargers</option><option>Power banks</option><option>Headphones</option><option>Wireless headphones / earphones</option><option>OTG/adapters</option><option>SD cards/USB</option><option>Other</option></select></label>
+<label class="catalogue-filter-control" data-filter="phones">Phone brand <select class="catalogue-filter-select" id="cataloguePhoneFilter" onchange="filterProducts()"><option value="">All phone brands</option><option>iPhone</option><option>Samsung</option><option>Google</option><option>Nokia</option><option>Other brands</option></select></label></div>
 <input type="text" id="catalogueSearch" class="search-bar-input" placeholder="🔍 Search products by name, brand, specifications, or flavours..." onkeyup="filterProducts()">
                 
                 <div class="catalogue-products-grid" id="catalogueGrid">
