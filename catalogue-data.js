@@ -3125,5 +3125,107 @@ const productsData = [
             "20mg/ml"
         ],
         "availability": "Call to confirm strength and stock"
+    },
+    {
+        "name": "IVG Pro Strawberry Raspberry Cherry Pod",
+        "category": "Replacement Pods",
+        "brand": "IVG",
+        "image": "catalogue-images/IVG Smart Max Strawberry Raspberry Cherry Replacement Pod.jpg",
+        "variants": [
+            "IVG Pro pod",
+            "Strawberry Raspberry Cherry",
+            "10mg nicotine"
+        ],
+        "flavors": [
+            "Strawberry Raspberry Cherry"
+        ],
+        "description": "IVG Pro pod in Strawberry Raspberry Cherry flavour. Call to confirm strength and current stock.",
+        "cardTypeLabel": "REPLACEMENT POD",
+        "flavorNote": "Strawberry Raspberry Cherry",
+        "strength": "10mg"
+    },
+    {
+        "name": "Vaporesso XROS Series 0.6Ω Mesh Pod (4 Pack)",
+        "category": "Replacement Pods",
+        "brand": "Vaporesso",
+        "image": "catalogue-images/Vaporesso XROS 0.6 Ohm Mesh Replacement Pods 4 Pack.jpg",
+        "variants": [
+            "XROS Series compatible",
+            "0.6Ω mesh",
+            "2ml",
+            "Pack of 4"
+        ],
+        "flavors": [],
+        "description": "Pack of four Vaporesso XROS Series 0.6Ω mesh replacement pods. Call to confirm compatibility and current stock.",
+        "cardTypeLabel": "REPLACEMENT POD",
+        "availability": "Call to confirm compatibility and stock"
+    },
+    {
+        "name": "Al Fakher Crown Bar Hypermax Prime Gum Mint Pod",
+        "category": "Replacement Pods",
+        "brand": "Al Fakher",
+        "image": "catalogue-images/Al Fakher Crown Bar Hypermax Prime Gum Mint Replacement Pod.jpg",
+        "variants": [
+            "Crown Bar Hypermax Prime",
+            "Gum Mint",
+            "50K"
+        ],
+        "flavors": [
+            "Gum Mint"
+        ],
+        "description": "Al Fakher Crown Bar Hypermax Prime pod in Gum Mint flavour. Call to confirm device compatibility and current stock.",
+        "cardTypeLabel": "REPLACEMENT POD",
+        "flavorNote": "Gum Mint"
+    },
+    {
+        "name": "Hayati Pro Max+ Blue Razz GB Pod",
+        "category": "Replacement Pods",
+        "brand": "Hayati",
+        "image": "catalogue-images/Hayati Pro Max Plus Blue Razz GB Replacement Pod.jpg",
+        "variants": [
+            "Pro Max+",
+            "Blue Razz GB",
+            "6000 puffs"
+        ],
+        "flavors": [
+            "Blue Razz GB"
+        ],
+        "description": "Hayati Pro Max+ pod in Blue Razz GB flavour. Call to confirm device compatibility and current stock.",
+        "cardTypeLabel": "REPLACEMENT POD",
+        "flavorNote": "Blue Razz GB"
+    },
+    {
+        "name": "SKE 600 Pro Lemon & Lime Pod",
+        "category": "Replacement Pods",
+        "brand": "SKE",
+        "image": "catalogue-images/SKE 600 Pro Lemon Lime Replacement Pod.jpg",
+        "variants": [
+            "600 Pro",
+            "Lemon & Lime",
+            "600 puffs"
+        ],
+        "flavors": [
+            "Lemon & Lime"
+        ],
+        "description": "SKE 600 Pro pod in Lemon & Lime flavour. Call to confirm device compatibility and current stock.",
+        "cardTypeLabel": "REPLACEMENT POD",
+        "flavorNote": "Lemon & Lime"
+    },
+    {
+        "name": "Elf Bar Pineapple Ice Prefilled Pod",
+        "category": "Replacement Pods",
+        "brand": "Elf Bar",
+        "image": "catalogue-images/Elf Bar Pineapple Ice Replacement Pod.jpg",
+        "variants": [
+            "Elf Bar 600 compatible",
+            "Pineapple Ice",
+            "Pack of 2"
+        ],
+        "flavors": [
+            "Pineapple Ice"
+        ],
+        "description": "Pack of two Elf Bar prefilled pods in Pineapple Ice flavour, compatible with Elf Bar 600 devices. Call to confirm current stock.",
+        "cardTypeLabel": "REPLACEMENT POD",
+        "flavorNote": "Pineapple Ice"
     }
 ];
