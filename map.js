@@ -9,7 +9,7 @@
 
         var iframe = document.createElement('iframe');
         iframe.src = src;
-        iframe.title = 'A&T Digital Repair Centre on Google Maps';
+        iframe.title = 'Mobile and Laptop Repairs on Google Maps';
         iframe.width = '100%';
         iframe.height = '100%';
         iframe.setAttribute('allowfullscreen', '');
