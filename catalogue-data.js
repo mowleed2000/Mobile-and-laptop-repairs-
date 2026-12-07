@@ -1,4 +1,4 @@
-// Official Mobile and Laptop Repairs in-store product catalogue
+// Official A&T Digital Repair Centre in-store product catalogue
 // Source: shop-provided Product Catalogue (2)
 const productsData = [
     {
